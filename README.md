@@ -6,7 +6,7 @@
 -->
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3000&pause=500&center=true&vCenter=true&width=500&lines=Hello%2C+World!+%F0%9F%91%8B;I'm+Tamanna+Parween;Full-Stack+Developer" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3000&pause=500&center=true&vCenter=true&width=500&lines=Hello%2C+World!+%F0%9F%91%8B;I'm+Tamanna+Parween;Frontend+Developer" alt="Typing Animation" />
 </h1>
 
 <p align="center">
@@ -32,7 +32,9 @@
 
 ### 👩‍💻 Professional Summary
 
-> Associate Software Developer with strong problem-solving and communication skills. Hands-on experience building scalable web applications using **JavaScript, ReactJS, REST APIs**, and modern development practices. Passionate about delivering technology-led solutions aligned with business transformation.
+> Frontend Developer with 1+ year of professional experience at Tealfeed, one prior internships, building
+responsive, high-performance user interfaces with ReactJS, Next.js, JavaScript (ES6+), HTML5, and
+CSS3. Passionate about delivering technology-led solutions aligned with business transformation.
 
 ---
 
@@ -79,7 +81,7 @@
     </tr>
     <tr>
       <td align="center" colspan="2">
-        <h3>☕ Responsive Coffee Website</h3>
+        <h3>☕ Responsive Coffee landing page</h3>
         <p>Modern and Responsive Website Design</p>
         <sub>HTML5 · CSS3 · JavaScript · Modern UI/UX</sub>
         <br/><br/>
@@ -137,7 +139,7 @@
 ### 📍 Based in
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Ranchi,_Jharkhand-India-ff9933?style=for-the-badge&logo=google-maps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bengaluru,_Karnataka-India-ff9933?style=for-the-badge&logo=google-maps&logoColor=white" />
   <img src="https://img.shields.io/badge/📞_+91_7352568261-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
 </p>
 
