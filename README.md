@@ -10,7 +10,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Associate_Software_Developer-2ea44f?style=for-the-badge&logo=code&logoColor=white" />
+  <img src="https://img.shields.io/badge/Frontend_Developer-2ea44f?style=for-the-badge&logo=code&logoColor=white" />
   <img src="https://img.shields.io/badge/Open_to_Work-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </p>
 
